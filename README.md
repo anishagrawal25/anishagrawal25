@@ -7,7 +7,7 @@
 
 # ANISHA AGRAWAL
 
-### SOFTWARE ENGINEERING · AI APPLICATIONS · OPEN SOURCE
+### SOFTWARE ENGINEERING 
 
 **Building practical software. Exploring intelligent systems. Contributing to open source.**
 
