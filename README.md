@@ -21,7 +21,7 @@
 
 ## About Me
 
-I'm Anisha Agrawal, a Computer Science Engineering student at **Kalvium**, pursuing Software Product Engineering.
+I'm Anisha Agrawal, a Computer Science Engineering student at **Kalvium**, pursuing Software Engineering.
 
 I enjoy building applications that combine thoughtful engineering with practical problem-solving. My interests include backend architecture, full-stack development, artificial intelligence, and open-source software.
 
